@@ -1,0 +1,8 @@
+{
+  "name": "family-historian-manual",
+  "version": "1.0.0",
+  "description": "Beginner manual for family historians with AI-assisted citation, evidence correlation, and reporting.",
+  "scripts": {
+    "test": "node --test test/"
+  }
+}

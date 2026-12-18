@@ -1,0 +1,6 @@
+Problem: A beginner family historian searching for a great-grandparent on Ancestry.com and FamilySearch finds five different records describing the same couple with conflicting birth dates and no source citations, and has no tool to reconcile them.
+Who: Beginner family historians (ages 30-65) who use Ancestry.com, FamilySearch.org, and FindAGrave, are comfortable with computers but not with genealogy software.
+Today: They cope by manually copying citations from each site, printing and filing printed records, and cross-checking conflicting dates by asking relatives; this is slow, error-prone, and they cannot produce a standardized source list for a family tree or DNA match report.
+Alternatives: Ancestry.com (lacks a calm beginner manual, source citation automation, and DNA match tracking); FamilySearch (free but lacks beginner manual, printable templates, and AI-assisted evidence correlation).
+Why this wins: It combines a beginner manual, static HTML site, printable source templates, research logs, a DNA match tracker, and AI-assisted citation building, evidence correlation, research question framing, and report drafting, all checked against genealogy standards, in a calm step-by-step tone.
+VERDICT: BUILD
