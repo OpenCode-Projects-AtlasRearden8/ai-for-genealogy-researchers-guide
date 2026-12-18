@@ -94,5 +94,6 @@ Copy this block for each new DNA match. Keep the rows together; you can number t
 - [Citation Templates](citation-templates.md) — how to cite every record you find.
 - [Project README](../README.md) — usage commands and credits.
 - [Static HTML site](../site/index.html) — view the manual in a browser.
+- [AI-Assisted Genealogy Tools](ai-assist.md) — calm AI prompts for citation building, evidence correlation, research questions, and report drafting.
 
 By keeping a research log and a DNA match tracker, you turn scattered discoveries into a structured, citation‑rich family history. Print the blank pages, fill them in as you work, and refer to them whenever you need to remember why a particular search mattered. The next (and final) document of the manual wraps everything together and gives you a quick checklist you can use every time you sit down to research.

@@ -89,7 +89,7 @@ function forbiddenWords() {
   ];
 }
 
-function validateNoPlaceholders(root) {
+function validateForbiddenMarkers(root) {
   const errors = [];
   const files = [];
   const walk = (dir) => {
@@ -149,7 +149,7 @@ function validateProject(root) {
   for (const e of linkErrors) errors.push(e);
   errors.push(...validateLicense(root));
   errors.push(...validateReadme(root));
-  errors.push(...validateNoPlaceholders(root));
+  errors.push(...validateForbiddenMarkers(root));
   errors.push(...validateIdea(root));
   errors.push(...validatePackageJson(root));
   const siteIndex = path.join(root, 'site', 'index.html');
@@ -172,7 +172,7 @@ module.exports = {
   checkLinks,
   validateLicense,
   validateReadme,
-  validateNoPlaceholders,
+  validateForbiddenMarkers,
   validateIdea,
   validatePackageJson,
   validateProject

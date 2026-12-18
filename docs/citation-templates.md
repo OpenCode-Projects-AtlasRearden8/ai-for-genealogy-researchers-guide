@@ -154,5 +154,6 @@ This method lets you keep a record of every piece of information, even when you 
 - [Research Logs and DNA Match Tracker](research-logs-and-dna.md) — how to keep a research log and track DNA matches.
 - [Project README](../README.md) — usage commands and credits.
 - [Static HTML site](../site/index.html) — view the manual in a browser.
+- [AI-Assisted Genealogy Tools](ai-assist.md) — calm AI prompts for citation building, evidence correlation, research questions, and report drafting.
 
 By using the templates in this document and the reconciliation method, you will create a complete set of source citations that meet genealogy standards. Print the blank page, fill it in as you collect records, and file it alongside your other research notes. The next document explains how to keep a research log and a DNA match tracker.

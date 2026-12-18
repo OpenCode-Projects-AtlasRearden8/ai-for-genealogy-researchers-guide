@@ -5,23 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Family Historian Manual</title>
 <style>
-  body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 800px; margin: 2rem auto; padding: 0 1rem; color: #111; }
-  h1 { font-size: 1.6rem; margin-bottom: 1rem; }
+  body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 840px; margin: 2rem auto; padding: 0 1rem; color: #1f2937; }
+  h1 { font-size: 1.8rem; margin-bottom: 0.5rem; }
+  h2 { font-size: 1.3rem; margin-top: 2rem; }
   a { color: #2563eb; }
+  ul, ol { margin: 0.5rem 0 0 1.5rem; }
+  .card { border: 1px solid #e5e7eb; border-radius: 8px; padding: 1rem; margin: 0.5rem 0; background: #f9fafb; }
+  code { background: #f3f4f6; padding: 0.1rem 0.3rem; border-radius: 4px; }
 </style>
 </head>
 <body>
 <h1>Family Historian Manual</h1>
-<p>A beginner manual for family historians, with Markdown docs, printable source templates, research logs, and a DNA match tracker.</p>
+<p>A beginner manual for family historians, with calm step-by-step guidance, printable source templates, research logs, and a DNA match tracker. AI assists source citation building, evidence correlation, research question framing, and report drafting, checked against genealogy standards.</p>
 <p>Created by <strong>Asdale Dynamics, LLC</strong>.</p>
-<p>Read the documentation:</p>
+
+<h2>Documentation</h2>
 <ul>
-  <li><a href="../docs/getting-started.md">Getting Started</a></li>
-  <li><a href="../docs/citation-templates.md">Citation Templates</a></li>
-  <li><a href="../docs/research-logs-and-dna.md">Research Logs &amp; DNA Match Tracker</a></li>
+  <li><a href="../docs/getting-started.md">Getting Started</a> — overview and calm start sequence.</li>
+  <li><a href="../docs/citation-templates.md">Citation Templates</a> — printable source templates for birth, marriage, death, census, and DNA matches.</li>
+  <li><a href="../docs/research-logs-and-dna.md">Research Logs &amp; DNA Match Tracker</a> — research log format and DNA match tracker.</li>
+  <li><a href="../docs/ai-assist.md">AI-Assisted Genealogy Tools</a> — calm AI prompts for citation building, evidence correlation, research questions, and report drafting.</li>
 </ul>
-<p>Run the offline validation:</p>
+
+<h2>Run the tools</h2>
 <pre><code>npm test
 node validate.js</code></pre>
+
+<p>Serve this page locally:</p>
+<pre><code>python3 -m http.server 8000</code></pre>
+<p>Then open http://localhost:8000/site/index.html in a browser.</p>
+
+<p>See the project <a href="../README.md">README</a> for full usage details.</p>
 </body>
 </html>

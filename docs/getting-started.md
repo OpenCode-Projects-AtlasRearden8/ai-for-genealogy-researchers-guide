@@ -60,3 +60,5 @@ Genealogy can feel overwhelming. Here are a few tips to keep your mind steady:
 - Ask for help only when you really need it. Relatives appreciate the effort and may share missing information.
 
 By following these steps, you will slowly transform a pile of uncited sources into a clear, citable family history. Remember that you are learning, and there is no rush. The manual is here to guide you gently.
+
+For calm AI-assisted prompts for citation building, evidence correlation, research question framing, and report drafting, see [AI-Assisted Genealogy Tools](ai-assist.md).
